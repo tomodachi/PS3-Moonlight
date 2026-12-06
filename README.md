@@ -100,7 +100,7 @@ Upon completion, the build outputs the standalone signed package in the `build/`
 1. Copy the generated `moonlight-ps3-*.pkg` file to the root of a FAT32-formatted USB drive.
 2. Plug the USB drive into your jailbroken PlayStation 3 console (running CFW or PS3HEN).
 3. On the PS3 XMB, navigate to **Game > Package Manager > Install Package Files > Standard** and select the package to install.
-4. Launch **Moonlight PS3** from your XMB Game column.
+4. Launch **Moonlight PS3** from your XMB Network column.
 5. Select the **Host IP** row and enter your Sunshine/GameStream host PC's IP address using the native PS3 On-Screen Keyboard.
 6. Select **Connect / Pair to Host**. A dedicated modal will display a 4-digit PIN.
 7. Open the Sunshine Web UI on your PC, navigate to the **PIN** tab, and enter the 4-digit PIN shown on your PS3 screen to authorize the connection.
